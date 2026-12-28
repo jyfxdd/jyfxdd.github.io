@@ -1,0 +1,50 @@
+* {box-sizing:border-box}
+body {max-width:844px;margin:0 auto;padding:52px 30px 24px;font:15px/1.5 "Segoe UI",Arial,sans-serif;color:#202124;background:white}
+a {color:#126bc1;text-decoration:none}
+a:hover,a:focus-visible {color:#b54c00;text-decoration:underline}
+header,article {display:grid;align-items:center;gap:38px;grid-template-columns:1fr 212px}
+img {display:block;width:100%}
+.portrait {aspect-ratio:1;object-fit:cover;border-radius:50%;object-position:center 32%}
+h1,h2,h3,p {margin:0}
+h1,h2 {font-weight:400;line-height:1.2}
+h1 {text-align:center;font-size:34px;margin-bottom:18px}
+h1 span {font-size:19px;color:#626973;white-space:nowrap}
+p {margin-top:11px}
+nav,.links {display:flex;flex-wrap:wrap;gap:4px 10px;color:#89919a}
+nav {justify-content:center}
+nav a {white-space:nowrap}
+nav {text-align:center;margin-top:16px}
+section {margin-top:35px}
+h2 {font-size:23px;margin-bottom:16px}
+h3 {font-size:16px;font-weight:600;line-height:1.32;margin-bottom:4px}
+article {grid-template-columns:220px 1fr;gap:26px}
+small,footer {display:block;font-size:13px;color:#606975;margin:4px 0}
+sup {line-height:0}
+footer {text-align:right;margin-top:42px}
+.cv h1 {margin-bottom:7px}
+.cv h2 {border-bottom:1px solid #d4dce5;padding-bottom:5px;font-size:20px}
+.cv h3 {margin-top:14px}
+.cv p {margin-top:4px}
+.cv time {float:right;color:#58626d;font-weight:400;font-size:14px}
+@media(max-width:700px){
+body {padding:28px 21px}
+header,article {grid-template-columns:1fr;gap:18px}
+.portrait {grid-row:1;width:145px;margin:auto}
+h1 {font-size:28px}
+article img {max-width:300px;margin:auto}
+.cv time {float:none;display:block}
+}
+@media print {
+@page {size:A4;margin:18mm}
+body {font-size:10.5pt;padding:0}
+nav,footer {display:none}
+section {margin-top:20px;break-inside:avoid}
+h2 {margin-bottom:10px}
+a {color:inherit}
+}
+
+html {scroll-padding-top:20px}
+a:focus-visible {outline:2px solid currentColor;outline-offset:3px}
+article img {border-radius:4px}
+@media(max-width:700px){nav,.links {gap:6px 8px} nav a,.links a {line-height:1.9}}
+@media print {nav,.links,footer {display:none}}
